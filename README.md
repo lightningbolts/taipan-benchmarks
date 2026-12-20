@@ -7,6 +7,8 @@ First, run the development server:
 ```bash
 npm run dev
 # or
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 yarn dev
 # or
 pnpm dev
